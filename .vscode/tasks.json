@@ -1,0 +1,34 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "🚀 Start Backend",
+      "type": "shell", "command": "mvn spring-boot:run",
+      "options": { "cwd": "${workspaceFolder}/backend", "env": { "DB_USERNAME": "postgres", "DB_PASSWORD": "password", "JWT_SECRET": "FitnessTrackerSecretKeyThatIsVeryLongAndSecure" } },
+      "group": "build",
+      "presentation": { "reveal": "always", "panel": "named", "name": "Backend" },
+      "problemMatcher": "$java"
+    },
+    {
+      "label": "🎨 Start Frontend",
+      "type": "shell", "command": "npm start",
+      "options": { "cwd": "${workspaceFolder}/frontend" },
+      "group": "build",
+      "presentation": { "reveal": "always", "panel": "named", "name": "Frontend" },
+      "problemMatcher": []
+    },
+    {
+      "label": "📦 Install Frontend Dependencies",
+      "type": "shell", "command": "npm install",
+      "options": { "cwd": "${workspaceFolder}/frontend" },
+      "presentation": { "reveal": "always", "panel": "shared" },
+      "problemMatcher": []
+    },
+    {
+      "label": "🐳 Docker Compose Up",
+      "type": "shell", "command": "docker-compose up --build",
+      "options": { "cwd": "${workspaceFolder}" },
+      "presentation": { "reveal": "always" }, "problemMatcher": []
+    }
+  ]
+}

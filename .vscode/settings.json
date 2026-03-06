@@ -1,0 +1,12 @@
+{
+  "java.configuration.runtimes": [{ "name": "JavaSE-25", "default": true }],
+  "editor.formatOnSave": true,
+  "editor.tabSize": 2,
+  "editor.fontSize": 14,
+  "editor.bracketPairColorization.enabled": true,
+  "explorer.fileNesting.enabled": true,
+  "files.exclude": { "**/node_modules": true, "**/target": true, "**/.git": true },
+  "[java]": { "editor.defaultFormatter": "redhat.java", "editor.tabSize": 4 },
+  "[typescript]": { "editor.defaultFormatter": "esbenp.prettier-vscode" },
+  "[typescriptreact]": { "editor.defaultFormatter": "esbenp.prettier-vscode" }
+}
